@@ -1,0 +1,22 @@
+# Secrets
+config/.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Database
+database/*.db
+
+# Generated / uploaded personal files
+generated/*
+!generated/.gitkeep
+uploads/*
+!uploads/.gitkeep
+logs/*
+!logs/.gitkeep
+
+# Frontend
+frontend/node_modules/
+frontend/dist/

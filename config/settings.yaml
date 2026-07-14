@@ -1,0 +1,20 @@
+# Non-secret defaults. Secrets live in .env instead.
+
+matching:
+  minimum_match_score: 90        # percent, user-configurable in Profile UI too
+  sort_by: ["match_score_desc", "posted_date_desc"]
+
+sources:
+  enabled:
+    - greenhouse
+    - lever
+    - ashby
+    - company_career_page
+
+automation:
+  require_manual_submit_confirmation: true   # user chose: always pause before final submit
+  pause_on_unknown_question: true
+
+learning:
+  enabled: true
+  min_decisions_before_adjusting: 10
